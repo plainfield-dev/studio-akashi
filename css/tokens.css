@@ -1,0 +1,96 @@
+/* ==========================================================================
+   Layer 1: Design Tokens — Studio AKASHI Official Website
+   Akashi Strait Navy × Sea-Mist Paper × Architectural Clarity
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Light Surfaces (Sea-Mist Paper & Coastal Stone) */
+  --bg-canvas: #f7f9fb;
+  --bg-surface: #edf2f6;
+  --bg-surface-deep: #e2e9f0;
+  --bg-card: #ffffff;
+
+  /* Color Palette — Dark Surfaces (Akashi Strait Deep Navy) */
+  --bg-navy: #0c1a26;
+  --bg-navy-soft: #132738;
+  --bg-navy-deep: #07111a;
+
+  /* Text Colors — WCAG AA/AAA Compliant */
+  --ink-primary: #11202e;
+  --ink-secondary: #33485b;
+  --ink-muted: #506578;
+
+  --ink-on-dark: #f4f7fa;
+  --ink-on-dark-soft: #c9d7e3;
+  --ink-on-dark-muted: #93a7ba;
+
+  /* Accents — Akashi Teal & Yūnagi Sand Gold */
+  --accent-sea: #165d7a;          /* AA compliant on #f7f9fb & #ffffff */
+  --accent-sea-hover: #0e465d;
+  --accent-sea-tint: rgba(22, 93, 122, 0.08);
+  --accent-sea-bright: #5fb6d6;   /* AA compliant on #0c1a26 */
+
+  --accent-sand: #876335;         /* AA compliant on #f7f9fb */
+  --accent-sand-light: #d6b685;   /* AA compliant on #0c1a26 */
+  --accent-sand-tint: rgba(135, 99, 53, 0.09);
+
+  /* Hairlines & Borders */
+  --line-subtle: rgba(17, 32, 46, 0.11);
+  --line-strong: rgba(17, 32, 46, 0.24);
+  --line-on-dark: rgba(244, 247, 250, 0.14);
+  --line-on-dark-strong: rgba(95, 182, 214, 0.36);
+
+  /* Typography */
+  --font-serif-jp: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-sans-jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-sans-en: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Fluid Type Scale — Body copy is strictly 16px (1rem) or larger */
+  --text-caption: 0.875rem;                                    /* 14px: badges, kickers, meta labels only */
+  --text-sm: 1rem;                                             /* 16px: secondary body, list text */
+  --text-base: clamp(1rem, 0.985rem + 0.12vw, 1.0625rem);      /* 16px–17px: primary body */
+  --text-lead: clamp(1.0625rem, 1rem + 0.32vw, 1.22rem);       /* 17px–19.5px */
+  --text-h3: clamp(1.22rem, 1.12rem + 0.45vw, 1.48rem);
+  --text-h2: clamp(1.62rem, 1.3rem + 1.4vw, 2.42rem);
+  --text-h1: clamp(1.75rem, 1.32rem + 1.72vw, 2.85rem);
+  --text-stat: clamp(2.1rem, 1.65rem + 1.8vw, 3.15rem);
+
+  /* Layout & Spacing */
+  --container-max: 1220px;
+  --container-narrow: 920px;
+  --gutter: clamp(20px, 4.5vw, 60px);
+  --section-pad-y: clamp(76px, 9.5vw, 140px);
+  --header-height: 80px;
+
+  /* Border Radius — Architectural & Crisp */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Motion — Smooth, Decisive, GPU-friendly */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.28s;
+  --duration-base: 0.58s;
+  --duration-slow: 0.88s;
+
+  /* Elevation */
+  --shadow-subtle: 0 8px 28px rgba(12, 26, 38, 0.06);
+  --shadow-soft: 0 20px 52px rgba(12, 26, 38, 0.1);
+  --shadow-dark: 0 28px 68px rgba(4, 10, 16, 0.42);
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-subnav: 50;
+  --z-header: 100;
+  --z-progress: 120;
+  --z-floating: 150;
+  --z-drawer: 200;
+  --z-skip: 400;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 66px;
+  }
+}
